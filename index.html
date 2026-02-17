@@ -1,0 +1,275 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SPO301 · Module 12 · My Advocacy Practice Plan (Form Only)</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+      margin: 0;
+      padding: 18px;
+      line-height: 1.45;
+      background: #fff;
+      color: #111;
+    }
+    h1 { margin: 0 0 6px; font-size: 1.25rem; }
+    p  { margin: 0 0 14px; color: #333; max-width: 85ch; }
+    .wrap { max-width: 980px; margin: 0 auto; }
+
+    /* Simple toolbar */
+    .toolbar {
+      display: flex;
+      justify-content: flex-end;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin: 0 0 12px;
+    }
+    button {
+      padding: 10px 12px;
+      border: 1px solid #222;
+      border-radius: 8px;
+      background: #111;
+      color: #fff;
+      cursor: pointer;
+      font-weight: 700;
+      font: inherit;
+    }
+    button.secondary {
+      background: #fff;
+      color: #111;
+    }
+
+    fieldset {
+      border: 1px solid #cfcfcf;
+      border-radius: 10px;
+      padding: 14px 14px 12px;
+      margin: 12px 0;
+    }
+    legend { font-weight: 700; padding: 0 8px; }
+    label { display: block; font-weight: 600; margin: 10px 0 6px; }
+    .hint { margin: 0 0 8px; color: #555; font-size: 0.92rem; }
+
+    .grid2 {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+      gap: 12px;
+      align-items: start;
+    }
+    .grid2 > div { min-width: 0; }
+    @media (max-width: 720px) { .grid2 { grid-template-columns: 1fr; } }
+
+    input, select, textarea {
+      width: 100%;
+      min-width: 0;
+      padding: 10px;
+      border: 1px solid #bdbdbd;
+      border-radius: 8px;
+      font: inherit;
+      background: #fff;
+    }
+    input, select { height: 44px; }
+    textarea { min-height: 96px; resize: vertical; }
+
+    /* Print / PDF */
+    @media print {
+      body { padding: 0; }
+      .wrap { max-width: 100%; }
+      .toolbar { display: none !important; }
+      input, select, textarea { border-color: #999; }
+      fieldset { break-inside: avoid; page-break-inside: avoid; }
+    }
+  </style>
+</head>
+
+<body>
+<div class="wrap">
+
+  <div class="toolbar">
+    <button type="button" id="pdfBtn" title="Opens your browser print dialog. Choose “Save as PDF”.">
+      Save / Download as PDF
+    </button>
+    <button type="button" class="secondary" id="clearBtn" title="Clears all fields.">
+      Clear form
+    </button>
+  </div>
+
+  <h1>Learning Activity 1 (Discussion Forum): My Advocacy Practice Plan</h1>
+  <p>
+    Draft an evidence-informed professional practice statement (not a generic course reflection) using
+    <strong>What?</strong> · <strong>So what?</strong> · <strong>Now what?</strong>. Use this page as your planning form.
+    To export, select <strong>Save / Download as PDF</strong> (your browser will prompt “Print”, then choose “Save as PDF”).
+  </p>
+
+  <form id="planForm" autocomplete="on">
+    <fieldset>
+      <legend>Student details (optional)</legend>
+      <div class="grid2">
+        <div>
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" placeholder="Firstname Lastname" />
+        </div>
+        <div>
+          <label for="context">Preferred sport management context</label>
+          <input id="context" name="context" type="text" placeholder="Community sport club / NGB / high performance, etc." />
+        </div>
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend>1) Strengths (2)</legend>
+      <p class="hint">For each: capability + concrete example + why it transfers to practice.</p>
+
+      <label for="s1_strength">Strength 1 statement</label>
+      <input id="s1_strength" name="s1_strength" type="text" placeholder="e.g., Evidence synthesis into actionable advocacy briefs" />
+
+      <label for="s1_example">Strength 1 example (from your work)</label>
+      <textarea id="s1_example" name="s1_example"></textarea>
+
+      <label for="s1_transfer">Strength 1 transfer to practice (why it matters)</label>
+      <textarea id="s1_transfer" name="s1_transfer"></textarea>
+
+      <label for="s2_strength">Strength 2 statement</label>
+      <input id="s2_strength" name="s2_strength" type="text" placeholder="e.g., Stakeholder framing and partnership thinking" />
+
+      <label for="s2_example">Strength 2 example (from your work)</label>
+      <textarea id="s2_example" name="s2_example"></textarea>
+
+      <label for="s2_transfer">Strength 2 transfer to practice (why it matters)</label>
+      <textarea id="s2_transfer" name="s2_transfer"></textarea>
+    </fieldset>
+
+    <fieldset>
+      <legend>2) Development needs (2)</legend>
+      <p class="hint">For each: specific gap + linked professional requirement + one development action.</p>
+
+      <label for="d1_need">Development need 1 (specific)</label>
+      <input id="d1_need" name="d1_need" type="text" />
+
+      <label for="d1_requirement">Professional requirement it relates to</label>
+      <input id="d1_requirement" name="d1_requirement" type="text" />
+
+      <label for="d1_action">One practical development action</label>
+      <textarea id="d1_action" name="d1_action"></textarea>
+
+      <label for="d2_need">Development need 2 (specific)</label>
+      <input id="d2_need" name="d2_need" type="text" />
+
+      <label for="d2_requirement">Professional requirement it relates to</label>
+      <input id="d2_requirement" name="d2_requirement" type="text" />
+
+      <label for="d2_action">One practical development action</label>
+      <textarea id="d2_action" name="d2_action"></textarea>
+    </fieldset>
+
+    <fieldset>
+      <legend>3) SMART goals (3) for the next 6–12 months</legend>
+      <p class="hint">For each goal: action/behaviour + support/resources + leading indicator KPI + review cadence.</p>
+
+      <label for="g1_action">Goal 1: Action/behaviour</label>
+      <textarea id="g1_action" name="g1_action"></textarea>
+
+      <div class="grid2">
+        <div>
+          <label for="g1_support">Support/resources</label>
+          <textarea id="g1_support" name="g1_support"></textarea>
+        </div>
+        <div>
+          <label for="g1_kpi">Leading indicator KPI</label>
+          <textarea id="g1_kpi" name="g1_kpi"></textarea>
+        </div>
+      </div>
+
+      <label for="g1_cadence">Review cadence</label>
+      <select id="g1_cadence" name="g1_cadence">
+        <option value="">Select…</option>
+        <option>Fortnightly</option>
+        <option>Monthly</option>
+        <option>Every 6 weeks</option>
+        <option>Quarterly</option>
+      </select>
+
+      <label for="g2_action">Goal 2: Action/behaviour</label>
+      <textarea id="g2_action" name="g2_action"></textarea>
+
+      <div class="grid2">
+        <div>
+          <label for="g2_support">Support/resources</label>
+          <textarea id="g2_support" name="g2_support"></textarea>
+        </div>
+        <div>
+          <label for="g2_kpi">Leading indicator KPI</label>
+          <textarea id="g2_kpi" name="g2_kpi"></textarea>
+        </div>
+      </div>
+
+      <label for="g2_cadence">Review cadence</label>
+      <select id="g2_cadence" name="g2_cadence">
+        <option value="">Select…</option>
+        <option>Fortnightly</option>
+        <option>Monthly</option>
+        <option>Every 6 weeks</option>
+        <option>Quarterly</option>
+      </select>
+
+      <label for="g3_action">Goal 3: Action/behaviour</label>
+      <textarea id="g3_action" name="g3_action"></textarea>
+
+      <div class="grid2">
+        <div>
+          <label for="g3_support">Support/resources</label>
+          <textarea id="g3_support" name="g3_support"></textarea>
+        </div>
+        <div>
+          <label for="g3_kpi">Leading indicator KPI</label>
+          <textarea id="g3_kpi" name="g3_kpi"></textarea>
+        </div>
+      </div>
+
+      <label for="g3_cadence">Review cadence</label>
+      <select id="g3_cadence" name="g3_cadence">
+        <option value="">Select…</option>
+        <option>Fortnightly</option>
+        <option>Monthly</option>
+        <option>Every 6 weeks</option>
+        <option>Quarterly</option>
+      </select>
+    </fieldset>
+
+    <fieldset>
+      <legend>4) Accountability and follow-up (closing the loop)</legend>
+      <label for="acc_mechanism">Accountability mechanism</label>
+      <textarea id="acc_mechanism" name="acc_mechanism" placeholder="Peer partner / supervisor check-in / community of practice, etc."></textarea>
+
+      <div class="grid2">
+        <div>
+          <label for="acc_reviewpoints">Two planned review points</label>
+          <textarea id="acc_reviewpoints" name="acc_reviewpoints" placeholder="e.g., 30/60/90 days, or Month 1 and Month 3"></textarea>
+        </div>
+        <div>
+          <label for="acc_evidence">Evidence you will bring</label>
+          <textarea id="acc_evidence" name="acc_evidence" placeholder="Artefact, metrics, feedback, meeting notes, reflective log"></textarea>
+        </div>
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend>Optional: sources/resources (if you choose to cite)</legend>
+      <label for="sources">Sources</label>
+      <textarea id="sources" name="sources" placeholder="Optional APA7-style references"></textarea>
+    </fieldset>
+  </form>
+</div>
+
+<script>
+  document.getElementById("pdfBtn").addEventListener("click", () => window.print());
+  document.getElementById("clearBtn").addEventListener("click", () => {
+    const f = document.getElementById("planForm");
+    f.reset();
+    // Ensure textareas clear even if browser doesn't on reset (rare)
+    f.querySelectorAll("textarea").forEach(t => t.value = "");
+  });
+</script>
+</body>
+</html>
